@@ -25,31 +25,55 @@ Sellers: They can advertise and sell photographic equipment, such as cameras, le
 
 ## Goals the User Could Accomplish
 Photographer
-*Upload and share their photos online.
-*Receive comments from other users.
-*Follow other photographers to get inspiration.
+* Upload and share their photos online.
+* Receive comments from other users.
+* Follow other photographers to get inspiration.
 
 Viewer
-*View and enjoy photos.
-*Follow their favorite photographers and get update.
-*Comment and like photos.
-*Create and share albums.
+* View and enjoy photos.
+* Follow their favorite photographers and get update.
+* Comment and like photos.
+* Create and share albums.
 
 Seller
-*Sponsor the website
-*Post photos to advertise their equipment.
-*Interact with users to increase their reputation.
-*Find photographers to cooperate with them.
+* Sponsor the website
+* Post photos to advertise their equipment.
+* Interact with users to increase their reputation.
+* Find photographers to cooperate with them.
 
-## Relation With Other Users
+## User's Relations With Other Users
 Photographer
-*Receive comments and likes from other users.
-*Follow other photographers.
+* Receive comments and likes from other users.
+* Follow other photographers.
 
 Viewer
-*Follow photographers
-*Save albums created by other users.
+* Follow photographers
+* Save albums created by other users.
 
 Seller
-*Advertise to certain users
-*Sell equipment to photographers
+* Advertise to certain users
+* Sell equipment to photographers
+
+## User's Relations With Domain Objects
+Photographer
+* Upload photos
+* Create posts.
+* Categorize photos
+* Manage posts
+
+Viewer
+* View photos
+* Comment and like on photos
+* Create albums
+* Add photos to albums
+
+Seller
+* View photos
+* Upload photos
+* Create posts
+
+## Relations With Other Domain Objects
+* A post can include many photos.
+* An album can contain many photos.
+* There could be many photos under a category.
+* A photo could have multiple categories.
